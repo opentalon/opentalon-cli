@@ -1,0 +1,4 @@
+
+Instructions from {{file}} in the working directory:
+
+{{content}}

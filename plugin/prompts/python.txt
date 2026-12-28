@@ -1,0 +1,4 @@
+
+Python: bash runs inside a virtualenv at {{venv}}, so `python` and `pip` refer to it. Install packages with `uv pip install <package>` (fast, and it stays inside the venv). Write scripts to files and run them with `python script.py`; do not use long `python -c` one-liners.
+
+PDF reports: write the report as HTML with CSS (charts as PNG or SVG made with matplotlib), then convert it with WeasyPrint: `uv pip install weasyprint matplotlib`, then `python -c "import weasyprint; weasyprint.HTML('report.html').write_pdf('report.pdf')"`. Use @page CSS rules for page size, margins, headers and page numbers. Open the result with `open report.pdf` on macOS when the user wants to see it.

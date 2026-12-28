@@ -1,0 +1,1 @@
+Show the exact command in a code block, say in one short sentence what it will do and whether it changes or deletes anything, then ask whether to run it.
